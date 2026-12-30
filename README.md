@@ -33,7 +33,7 @@
 ✣ **Jason and Lucia:** made for both of them. If the other one is around, they sit down by the fire with you  
 ✣ **Make camp:** get out of town, find flat ground and set up. The prompt only shows where you can camp, away from roads, buildings and people  
 ✣ **A real fire:** light it, stoke it, let it burn low or put it out. It burns down on its own, and heavy rain puts it out  
-✣ **Chop your own firewood:** buy a hatchet and take it to a tree, with our own custom animation. Without one you pick up sticks  
+✣ **Chop your own firewood:** buy a hatchet and take it to a tree, with my own custom animation. Without one you pick up sticks  
 ✣ **Cook:** fish you caught with the game's own fishing, meat you hunted, hot dogs and beans. Over the fire, on the stove, or on the grill with the game's own grilling  
 ✣ **Coffee and beer:** a kettle on the heat, a cooler to grab a cold one from  
 ✣ **Sleep out:** turn in for the night in your tent and wake up at camp. It saves your game with the game's own autosave  
@@ -44,9 +44,9 @@
 ✣ **Change clothes and wash up:** the clothes trunk opens the game's own wardrobe, and there's a water jug to freshen up at  
 ✣ **Take it slow:** sit by the fire, read a book, turn on the radio, lie under the stars or wait for sunrise  
 
-## WORKS WITH OUR OTHER MODS
+## WORKS WITH MY OTHER MODS
 
-None of them is needed.
+You don't need any of them.
 
 ✣ **TAMED:** your pet lies down by the fire  
 

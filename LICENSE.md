@@ -24,7 +24,7 @@ These keep their own licenses, which come before the terms above for those parts
 - **ViceHook** by 0x000NULL: how the game's scenes and body poses are reached. **MIT License**.
 - **IMZ Map Editor** by TheImZguy (IMZ): the camp builder's camera follows its editor, and prop names come from its catalog. **MIT License**.
 - **GTA VI Landmarks Data** by gtadb.org and contributors (https://map.gtadb.org): store and region positions in `shops.txt` and `regions.txt`, picked out and turned into OFF GRID's own lists. Licensed **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/).
-- **Axe hit sound** by Aleksandr Sablin. It is not ours to license.
+- **Axe hit sound** by Aleksandr Sablin. It is not mine to license.
 - **Anton** font, by Vernon Adams: **SIL Open Font License 1.1** (`OffGrid/ui/OFL-Anton.txt`).
 
 OFF GRID is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA are their trademarks. OFF GRID includes no game files.
