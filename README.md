@@ -15,8 +15,7 @@
 
 **[Download the latest release](../../releases/latest)**
 
-<!-- DROP THE TRAILER MP4 ON THE EMPTY LINE UNDER THIS -->
-
+<a href="https://youtu.be/Erj0JGKTutY"><img src="images/trailer.webp" width="100%" alt="Watch the OFF GRID trailer"></a>
 
 **[Watch the trailer](https://youtu.be/Erj0JGKTutY)**
 
