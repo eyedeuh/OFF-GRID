@@ -46,8 +46,6 @@
 
 ## WORKS WITH MY OTHER MODS
 
-You don't need any of them.
-
 ✣ **TAMED:** your pet lies down by the fire  
 
 ## INSTALLATION
